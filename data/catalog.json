@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "name": "ананас",
+      "price": 200.0,
+      "weight_kg": 2.0
+    },
+    {
+      "name": "тыква",
+      "price": 200.0,
+      "weight_kg": 2.0
+    },
+    {
+      "name": "персик",
+      "price": 100.0,
+      "weight_kg": 0.0
+    },
+    {
+      "name": "помидор",
+      "price": 150.0,
+      "weight_kg": 0.0
+    }
+  ],
+  "services": []
+}

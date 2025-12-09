@@ -1,0 +1,73 @@
+{
+  "orders": [
+    {
+      "customer_name": "Иванов Иван",
+      "status": "new",
+      "discount": {
+        "type": "PercentageDiscount",
+        "percent": 20.0
+      },
+      "items": [
+        {
+          "type": "Product",
+          "name": "яблоко",
+          "quantity": 4,
+          "price": 100.0,
+          "weight_kg": 2.0
+        },
+        {
+          "type": "Product",
+          "name": "тыква",
+          "quantity": 3,
+          "price": 200.0,
+          "weight_kg": 2.0
+        }
+      ],
+      "tasks": []
+    },
+    {
+      "customer_name": "Петров Петр",
+      "status": "new",
+      "discount": {
+        "type": "NoDiscount"
+      },
+      "items": [
+        {
+          "type": "Product",
+          "name": "персик",
+          "quantity": 3,
+          "price": 100.0,
+          "weight_kg": 0.0
+        },
+        {
+          "type": "Product",
+          "name": "тыква",
+          "quantity": 1,
+          "price": 200.0,
+          "weight_kg": 4.0
+        }
+      ],
+      "tasks": []
+    },
+    {
+      "customer_name": "Сидоров Сидор",
+      "status": "new",
+      "discount": {
+        "type": "PercentageDiscount",
+        "percent": 30.0
+      },
+      "items": [
+        {
+          "type": "Product",
+          "name": "помидор",
+          "quantity": 1,
+          "price": 150.0,
+          "weight_kg": 2.0
+        }
+      ],
+      "tasks": []
+    }
+  ],
+  "products": [],
+  "config": {}
+}
